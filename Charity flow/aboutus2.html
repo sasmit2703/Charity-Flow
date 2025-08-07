@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Charity Flow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffffff;
+      color: #1d3557;
+    }
+
+    .hero {
+      height: 35vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5%;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .logout-button {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      background-color: #e63946;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .logout-button:hover {
+      background-color: #d62839;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .site-title {
+      font-size: 70px;
+      font-weight: 700;
+    }
+
+    .tagline {
+      font-size: 20px;
+      font-weight: 400;
+      margin-top: 5px;
+      opacity: 0;
+      transition: opacity 0.5s ease-in-out;
+      min-height: 1.2em;
+    }
+
+    .tagline.show {
+      opacity: 1;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 50px;
+      padding: 20px 10px;
+      background-color: white;
+      border-top: 1px solid #ccc;
+      border-bottom: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #1d3557;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #e63946;
+    }
+
+    .content {
+      padding: 40px 10%;
+    }
+
+    .content h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .content p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .site-title {
+        font-size: 45px;
+      }
+
+      .content {
+        padding: 20px 5%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <button class="logout-button">Logout</button>
+    <div class="site-header">
+      <div class="site-title">About Us</div>
+      <div class="tagline" id="tagline">Empowering Giving, Building Trust.</div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="#">Our Services</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <!-- ABOUT US CONTENT -->
+  <div class="content">
+    <h2>Our Mission</h2>
+    <p>Our mission is to make giving effortless, impactful, and transparent.</p>
+
+    <h2>What We Do</h2>
+    <p>We aim to empower NGOs by expanding their reach and supporting their missions, while enabling donors to contribute with confidence, knowing their funds are being used responsibly and effectively. By fostering trust and accountability, we strive to build a stronger, more connected ecosystem of giving.</p>
+
+    <h2>How We Started</h2>
+    <p>Charity Flow was founded to bridge the gap between generous donors and credible NGOs. We realized the need for a transparent, efficient platform that connects people who want to help with those working to create real change.</p>
+  </div>
+
+  <script>
+    const taglines = [
+      "Empowering Giving, Building Trust.",
+      "Connecting Generosity with Purpose.",
+      "Where Transparency Meets Compassion.",
+      "Making Every Contribution Count."
+    ];
+
+    let index = 0;
+    const taglineElement = document.getElementById('tagline');
+
+    function rotateTagline() {
+      taglineElement.classList.remove('show');
+      setTimeout(() => {
+        index = (index + 1) % taglines.length;
+        taglineElement.textContent = taglines[index];
+        taglineElement.classList.add('show');
+      }, 500);
+    }
+
+    taglineElement.classList.add('show');
+    setInterval(rotateTagline, 3000);
+  </script>
+</body>
+</html>

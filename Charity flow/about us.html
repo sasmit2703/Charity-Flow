@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Charity Flow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffffff;
+      color: #1d3557;
+    }
+
+    .hero {
+      height: 35vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5%;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .logout-button {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      background-color: #e63946;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .logout-button:hover {
+      background-color: #d62839;
+    }
+
+    .logo svg {
+      width: 40px;
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .site-title {
+      font-size: 70px;
+      font-weight: 700;
+    }
+
+    .tagline {
+      font-size: 20px;
+      font-weight: 400;
+      margin-top: 5px;
+      opacity: 1;
+      min-height: 1.2em;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 50px;
+      padding: 20px 10px;
+      background-color: white;
+      border-top: 1px solid #ccc;
+      border-bottom: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #1d3557;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #e63946;
+    }
+
+    .content {
+      padding: 30px 5%;
+    }
+
+    .main-content {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .main-content h2 {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .main-content p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .main-content ul {
+      padding-left: 20px;
+      margin-bottom: 20px;
+    }
+
+    .main-content ul li {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <button class="logout-button">Logout</button>
+    <div class="site-header">
+      <div class="logo">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <path d="M44 10c0 6-6 12-12 18-6-6-12-12-12-18a12 12 0 0124 0z" fill="#4dabf7"/>
+          <path d="M16 36c2 10 14 14 20 14 6 0 12-2 12-8s-4-10-12-10c-4 0-10 2-12 4" fill="#ffd6a5"/>
+          <path d="M28 40c0 2 2 4 4 4s4-2 4-4" stroke="#fff" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <div class="site-title">Charity Flow</div>
+      <div class="tagline">Together we make a difference.</div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <div class="navbar">
+    <a href="/aboutus.html">About Us</a>
+    <a href="#">Our Services</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <!-- MAIN CONTENT ONLY (NO SIDEBAR) -->
+  <div class="content">
+    <div class="main-content">
+      <h2>Our Mission</h2>
+      <p>At Charity Flow, our mission is to connect generous hearts with meaningful causes. We aim to make donating simple, impactful, and accessible for everyone — whether you're giving clothes, books, utensils, or time.</p>
+
+      <h2>Our Vision</h2>
+      <p>We envision a world where no resource goes unused and no help goes unheard. A world where communities thrive through shared effort, and support flows seamlessly from those who have to those who need.</p>
+
+      <h2>Our Values</h2>
+      <ul>
+        <li><strong>Transparency:</strong> Every donation is tracked and accounted for.</li>
+        <li><strong>Integrity:</strong> We stay true to our purpose — serving people and planet.</li>
+        <li><strong>Accessibility:</strong> Donation shouldn't be difficult. We make it easy.</li>
+        <li><strong>Empathy:</strong> We listen before we act. People come first.</li>
+      </ul>
+
+      <h2>What We Do</h2>
+      <p>Charity Flow is a platform where individuals and NGOs connect to give and receive non-monetary donations. Users upload items, select drop-off points, and track their donation history. NGOs can request support, and our system filters out spam to ensure only genuine help reaches the right hands.</p>
+
+      <h2>Our Impact</h2>
+      <p>We’ve helped books find classrooms, clothes reach shelters, and utensils support families. With every item passed on, we reduce waste and increase compassion. Every action counts, and yours can too.</p>
+
+      <p>Be a part of this movement. Be the reason someone believes in kindness again.</p>
+    </div>
+  </div>
+</body>
+</html>

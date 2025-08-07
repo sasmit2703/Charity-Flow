@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | Charity Flow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f6fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-container {
+      background: #fff;
+      padding: 40px 32px 32px 32px;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 24px rgba(30, 64, 175, 0.07);
+      border-top: 4px solid #1d3557;
+      position: relative;
+      overflow: hidden;
+    }
+
+    h2 {
+      text-align: center;
+      color: #1d3557;
+      margin-bottom: 24px;
+      font-weight: 700;
+      font-size: 1.7rem;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 7px;
+      font-weight: 500;
+      color: #1d3557;
+      font-size: 15px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #d1d9e6;
+      border-radius: 6px;
+      font-size: 15px;
+      background: #f8fafc;
+      color: #222;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      box-shadow: none;
+      outline: none;
+    }
+    input:focus, select:focus {
+      border-color: #457b9d;
+      box-shadow: 0 0 0 2px #a8dadc33;
+    }
+    .form-group input[type="password"] {
+      letter-spacing: 0.1em;
+    }
+    .form-group input[type="email"]::placeholder,
+    .form-group input[type="tel"]::placeholder {
+      color: #b0b8c1;
+      opacity: 1;
+    }
+    .form-group .input-icon {
+      position: absolute;
+      left: 12px;
+      top: 38px;
+      font-size: 1.1em;
+      color: #a8dadc;
+      pointer-events: none;
+    }
+
+    .role-selector {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      gap: 8px;
+    }
+    .role-selector label {
+      flex: 1;
+      text-align: center;
+      padding: 10px 0;
+      background: #f8fafc;
+      border: 1.5px solid #d1d9e6;
+      cursor: pointer;
+      border-radius: 6px;
+      margin: 0;
+      font-weight: 500;
+      font-size: 15px;
+      color: #1d3557;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+      box-shadow: none;
+    }
+    .role-selector input[type="radio"] {
+      display: none;
+    }
+    .role-selector input[type="radio"]:checked + label {
+      background: #1d3557;
+      color: #fff;
+      border-color: #1d3557;
+      font-weight: 600;
+      box-shadow: none;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 13px;
+      background: #1d3557;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, box-shadow 0.2s;
+      box-shadow: 0 2px 8px rgba(30, 64, 175, 0.06);
+      letter-spacing: 0.1px;
+    }
+    .login-btn:hover {
+      background: #457b9d;
+      box-shadow: 0 4px 16px rgba(30, 64, 175, 0.10);
+    }
+
+    .footer-text {
+      text-align: center;
+      font-size: 13px;
+      margin-top: 24px;
+      color: #7a7a7a;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>Login to Charity Flow</h2>
+
+    <form id="loginForm">
+      <!-- Role Selector -->
+      <div class="form-group">
+        <div class="role-selector">
+          <input type="radio" name="role" id="donor" value="donor" checked>
+          <label for="donor">Donor</label>
+          <input type="radio" name="role" id="admin" value="admin">
+          <label for="admin">Admin</label>
+        </div>
+      </div>
+
+      <!-- Donor Fields -->
+      <div class="form-group donor-field">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+      </div>
+
+      <div class="form-group donor-field">
+        <label for="donor-email">Email ID</label>
+        <input type="email" id="donor-email" name="donor-email" placeholder="Enter your email">
+      </div>
+
+      <div class="form-group donor-field">
+        <label for="location">Drop-off Location</label>
+        <select id="location" name="location">
+          <option value="" disabled selected>Select a location</option>
+          <option value="pune">Pune</option>
+          <option value="mumbai">Mumbai</option>
+          <option value="nagpur">Nagpur</option>
+          <option value="nashik">Nashik</option>
+        </select>
+      </div>
+
+      <!-- Admin Fields -->
+      <div class="form-group admin-field hidden">
+        <label for="admin-email">Email ID</label>
+        <input type="email" id="admin-email" name="admin-email" placeholder="Enter Admin email">
+      </div>
+      <div class="form-group admin-field hidden">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter Admin password">
+      </div>
+
+      <button class="login-btn" type="submit">Login</button>
+    </form>
+
+    <div class="footer-text">
+      By continuing, you agree to our Terms and Privacy Policy.
+    </div>
+  </div>
+
+  <script>
+    // Role toggle logic
+    const donorRadio = document.getElementById("donor");
+    const adminRadio = document.getElementById("admin");
+
+    const donorFields = document.querySelectorAll(".donor-field");
+    const adminFields = document.querySelectorAll(".admin-field");
+
+    donorRadio.addEventListener("change", toggleFields);
+    adminRadio.addEventListener("change", toggleFields);
+
+    function toggleFields() {
+      const isDonor = donorRadio.checked;
+
+      donorFields.forEach(el => {
+        el.classList.toggle("hidden", !isDonor);
+      });
+
+      adminFields.forEach(el => {
+        el.classList.toggle("hidden", isDonor);
+      });
+    }
+
+    toggleFields(); // Initialize correctly
+  </script>
+  <script>
+  document.getElementById('loginForm').addEventListener('submit', async function (e) {
+    e.preventDefault();
+
+    const role = document.querySelector('input[name="role"]:checked').value;
+
+    if (role === 'donor') {
+      const phone = document.getElementById('phone').value;
+      const email = document.getElementById('donor-email').value;
+      const location = document.getElementById('location').value;
+
+      const response = await fetch('/api/auth/login-donor', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ phone, email, location })
+      });
+
+      if (response.ok) {
+        window.location.href = '/home.html';
+      } else {
+        alert('Invalid donor credentials.');
+      }
+
+    } else if (role === 'admin') {
+      const email = document.getElementById('admin-email').value;
+      const password = document.getElementById('password').value;
+
+      const response = await fetch('/api/auth/login-admin', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password })
+      });
+
+      if (response.ok) {
+        window.location.href = '/admin-dashboard.html';
+      } else {
+        alert('Invalid admin credentials.');
+      }
+    }
+  });
+</script>
+
+
+</body>
+</html>

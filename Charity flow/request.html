@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Donation Requests - Admin | Charity Flow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      padding: 20px;
+    }
+
+    header {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .request-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .request-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 16px;
+      width: 300px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .request-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .category {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 4px;
+    }
+
+    .description {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .user-info {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      margin-top: auto;
+    }
+
+    .btn {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .approve {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    .reject {
+      background-color: #f44336;
+      color: white;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Donation Requests</header>
+
+  <div class="request-container">
+    <!-- Example Donation Request Card -->
+    <div class="request-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQJhLbuA6d8rr18ETPx8lR8PyE1iRn5i09cA&s" alt="Donated Item">
+      <div class="category">Category: Clothes</div>
+      <div class="description">Warm winter jackets, gently used.</div>
+      <div class="user-info">User: rohan@example.com<br>Drop-off: Pune Central</div>
+      <div class="actions">
+        <button class="btn approve">Approve</button>
+        <button class="btn reject">Reject</button>
+      </div>
+    </div>
+
+    <!-- Add more cards as needed dynamically -->
+  </div>
+
+</body>
+</html>

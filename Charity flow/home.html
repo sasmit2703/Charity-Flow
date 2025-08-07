@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Charity Flow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #1d3557;
+      --secondary-color: #e63946;
+      --bg-color: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--primary-color);
+    }
+
+    .hero {
+      height: 35vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5%;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .logout-button {
+      position: absolute;
+      top: 2vh;
+      right: 3vw;
+      background-color: var(--secondary-color);
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .site-title {
+      font-size: 4rem;
+      font-weight: 700;
+    }
+
+    .tagline {
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-top: 5px;
+      opacity: 0;
+      transition: opacity 0.5s ease-in-out;
+    }
+
+    .tagline.show {
+      opacity: 1;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      background-color: white;
+      border-top: 1px solid #ccc;
+      border-bottom: 1px solid #ccc;
+      flex-wrap: wrap;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--primary-color);
+    }
+
+    .navbar a:hover {
+      color: var(--secondary-color);
+    }
+
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 2rem 5%;
+    }
+
+    .main-content {
+      flex: 1 1 70%;
+      margin-bottom: 2rem;
+    }
+
+    .banners {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .banner {
+      flex: 1 1 30%;
+      text-align: center;
+    }
+
+    .banner img {
+      width: 3rem;
+      height: 3rem;
+    }
+
+    .sidebar {
+      flex: 1 1 25%;
+      padding: 1rem;
+      background-color: #f1f1f1;
+      border-radius: 10px;
+    }
+
+    .ad-card {
+      background-color: white;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 6px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .ad-card button {
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      background-color: var(--primary-color);
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        height: auto;
+        padding: 2rem 1rem;
+      }
+
+      .site-title {
+        font-size: 2.5rem;
+      }
+
+      .tagline {
+        font-size: 1rem;
+      }
+
+      .content {
+        flex-direction: column;
+        padding: 1rem;
+      }
+
+      .main-content, .sidebar {
+        flex: 1 1 100%;
+      }
+
+      .banners {
+        flex-direction: column;
+      }
+
+      .banner {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <button class="logout-button">Logout</button>
+    <div class="site-header">
+      <div class="site-title">Charity Flow</div>
+      <div class="tagline" id="tagline">Bringing kindness to every corner.</div>
+    </div>
+  </div>
+
+  <div class="navbar">
+    <a href="frontend.html">Home</a>
+    <a href="ourservices.html">Our Services</a>
+    <a href="donate.html">Donate</a>
+    <a href="contactus.html">Contact Us</a>
+  </div>
+
+  <div class="content">
+    <div class="main-content">
+      <h2>Welcome to Charity Flow</h2>
+      <p>We connect donors with impactful initiatives...</p>
+      <div class="banners">
+        <div class="banner">
+          <img src="https://img.icons8.com/ios-filled/100/heart-with-arrow--v1.png" />
+          <h4>Compassion First</h4>
+          <p>Providing essentials to communities in crisis.</p>
+        </div>
+        <div class="banner">
+          <img src="https://img.icons8.com/ios-filled/100/graduation-cap.png" />
+          <h4>Education for All</h4>
+          <p>Empowering children through learning worldwide.</p>
+        </div>
+        <div class="banner">
+          <img src="https://img.icons8.com/ios-filled/100/hospital-room.png" />
+          <h4>Hope and Healing</h4>
+          <p>Delivering medical aid and emotional support to those in need.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <div class="ad-card">
+        <h4>Helping Hands</h4>
+        <p>Support our drive to build wells in rural areas.</p>
+        <button>Donate Now</button>
+      </div>
+      <div class="ad-card">
+        <h4>Bright Futures</h4>
+        <p>Help fund education kits for underprivileged children.</p>
+        <button>Donate Now</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const taglines = [
+      "Bringing kindness to every corner.",
+      "Be the change you want to see.",
+      "Every small help counts.",
+      "Together we make a difference."
+    ];
+
+    let index = 0;
+    const taglineElement = document.getElementById('tagline');
+
+    function rotateTagline() {
+      taglineElement.classList.remove('show');
+      setTimeout(() => {
+        index = (index + 1) % taglines.length;
+        taglineElement.textContent = taglines[index];
+        taglineElement.classList.add('show');
+      }, 500);
+    }
+
+    taglineElement.classList.add('show');
+    setInterval(rotateTagline, 3000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<form id="donationForm">
+  <input type="text" name="imageUrl" placeholder="Image URL" required>
+  <input type="text" name="category" placeholder="Category (Books, Clothes, etc)" required>
+  <input type="text" name="description" placeholder="Description" required>
+  <input type="email" name="userEmail" placeholder="Your Email" required>
+  <input type="text" name="userPhone" placeholder="Phone" required>
+  <input type="text" name="dropoffLocation" placeholder="Dropoff Location" required>
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+  document.getElementById('donationForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const formData = new FormData(e.target);
+    const data = Object.fromEntries(formData);
+
+    const response = await fetch('http://localhost:3000/api/donate', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+
+    const result = await response.json();
+    alert(result.message);
+  });
+</script>
